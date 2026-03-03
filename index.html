@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project Bootstrap</title>
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="mystyle.css">
+</head>
+
+<body style="background-color:#f4f1fb; color:#3d2b56;">
+
+  <!-- Navbar awal -->
+  <nav class="navbar navbar-expand-lg sticky-top shadow-sm" style="background-color:#9f86e9;">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#home">
+        <img class="brand-cs" src="gambar/diah6.jpg" alt="Bootstrap" style="width:50px; height:50px; border-radius:50%;">
+      </a>
+      <a class="navbar-brand fw-bold text-white" href="#home">Diah Afsari</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" style="filter:invert(1);"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link text-white active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#profile">Profile</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#about">About Me</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#article">Article</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#guestbook">Guestbook</a></li>
+        </ul>
+
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-light" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- Navbar akhir -->
+
+  <!-- Banner awal -->
+  <div id="home" class="container-fluid banner-cs text-center d-flex flex-column justify-content-center align-items-center" 
+     style="background: linear-gradient(135deg,#cbb8ff,#9f86e9); height:100vh;">
+    <h1 class="fw-bold text-white">Diah Afsari</h1>
+    <p class="text-white fs-5">“Selamat datang di ruang kecil penuh cerita dan makna, wadah sederhana untuk menulis, bermimpi, dan berbagi.”</p>
+    <a href="#guestbook" class="btn btn-light mt-3">Contact Me</a>
+  </div>
+  <!-- Banner akhir -->
+
+  <!-- Profile Awal -->
+<section id="profile" class="py-5" style="background-color:#f8f6fd;">
+  <div class="container-fluid px-5">
+    <div class="row align-items-center">
+      
+      <div class="col-md-4 text-center mb-4 mb-md-0">
+        <img src="gambar/diah9.jpg" alt="Foto Diah Afsari" 
+             class="rounded-circle shadow img-fluid" style="width:220px; height:220px; object-fit:cover;">
+        <h4 class="mt-3 fw-bold">Diah Afsari</h4>
+        <p class="text-muted">Mahasiswi Sistem Informasi</p>
+      </div>
+
+      <div class="col-md-8">
+        <div class="card shadow-lg border-0" style="background-color:#ffffff;">
+          <div class="card-body p-4">
+            <h3 class="card-title mb-4 text-center fw-bold" style="color:#7b5fcf;">Profile</h3>
+            <div class="table-responsive">
+              <table class="table table-borderless">
+                <tbody>
+                  <tr>
+                    <th style="width: 35%;">Nama Lengkap</th>
+                    <td>: Diah Afsari</td>
+                  </tr>
+                  <tr>
+                    <th>Panggilan</th>
+                    <td>: Diah</td>
+                  </tr>
+                  <tr>
+                    <th>Jenis Kelamin</th>
+                    <td>: Perempuan</td>
+                  </tr>
+                  <tr>
+                    <th>Agama</th>
+                    <td>: Islam</td>
+                  </tr>
+                  <tr>
+                    <th>Alamat</th>
+                    <td>: Jl. Menggala Pujud Km.21</td>
+                  </tr>
+                  <tr>
+                    <th>Kab/Kota</th>
+                    <td>: Kab. Rokan Hilir</td>
+                  </tr>
+                  <tr>
+                    <th>Email</th>
+                    <td>: 12450321251@students.uin-suska.ac.id</td>
+                  </tr>
+                  <tr>
+                    <th>No. WhatsApp</th>
+                    <td>: 0821 7492 6205</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- Profile Akhir -->
+
+<!-- Gallery awal -->
+<div class="container-fluid pb-5 margin-about" id="gallery" style="background-color:#9f86e9;">
+  <div class="container text-center px-5 py-5">
+    <h2 class="fw-bold mb-4 text-white">~ GALLERY ~</h2>
+
+    <div class="row g-3 align-items-center">
+      <div class="col-md-8">
+        <div class="row g-3">
+          <div class="col-3"><img src="gambar/diah1.jpg" class="img-fluid rounded shadow-sm"></div>
+          <div class="col-3"><img src="gambar/diah6.jpg" class="img-fluid rounded shadow-sm"></div>
+          <div class="col-3"><img src="gambar/diah3.jpg" class="img-fluid rounded shadow-sm"></div>
+          <div class="col-3"><img src="gambar/diah11.jpg" class="img-fluid rounded shadow-sm"></div>
+          <div class="col-3"><img src="gambar/diah10.jpg" class="img-fluid rounded shadow-sm"></div>
+          <div class="col-3"><img src="gambar/foto pribadi.jpg" class="img-fluid rounded shadow-sm"></div>
+          <div class="col-3"><img src="gambar/diah12.jpg" class="img-fluid rounded shadow-sm"></div>
+          <div class="col-3"><img src="gambar/diah13.jpg" class="img-fluid rounded shadow-sm"></div>
+        </div>
+      </div>
+
+      <div class="col-md-4 big-photo">
+        <img src="gambar/diah9.jpg" class="img-fluid rounded shadow" style="height:350px; width:100%; object-fit:cover;">
+      </div>
+    </div> 
+  </div>
+</div>
+<!-- Gallery akhir -->
+
+<!-- About -->
+<section id="about" class="py-5" style="background-color:#f8f6fd;">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+
+        <div class="card shadow border-0 rounded-4" style="background-color:#ffffff;">
+          <div class="card-body p-5">
+
+            <h2 class="text-center mb-4 fw-bold" style="color:#7b5fcf;">
+              About Me
+            </h2>
+
+            <div class="row align-items-center">
+              
+              <div class="col-md-4 text-center mb-4 mb-md-0">
+                <img src="gambar/diah12.jpg"
+                     class="img-fluid rounded-circle shadow"
+                     style="width:200px; height:200px; object-fit:cover;">
+              </div>
+
+              <div class="col-md-8">
+                <p style="color:#555;">
+                  Aku adalah seorang gadis sederhana berusia <strong>20 tahun</strong>,
+                  berasal dari <strong>Tanah Putih, Rokan Hilir</strong>.
+                  Dari tempat kecil yang penuh kenangan, aku melangkah pergi merantau
+                  untuk menuntut ilmu dan mengenal dunia yang lebih luas.
+                </p>
+
+                <p style="color:#555;">
+                  Perjalanan ini bukan hanya tentang kuliah, tetapi tentang keberanian
+                  meninggalkan zona nyaman, belajar mandiri, dan menemukan versi terbaik
+                  dari diri sendiri. Ada mimpi-mimpi yang dulu bahkan tak pernah terbayangkan,
+                  namun kini perlahan mulai berani untuk kugapai.
+                </p>
+
+                <p style="color:#555;">
+                  Aku percaya bahwa setiap langkah kecil yang diambil hari ini
+                  akan membawa pada masa depan yang lebih indah. 
+                  Dan di sinilah ceritaku dimulai — tentang perjuangan, harapan,
+                  dan cita-cita yang terus tumbuh bersama waktu 💜
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+<!-- aboutme akhir -->
+
+<!-- Artikel awal -->
+<div class="container-fluid py-5" id="article" style="background-color:#9f86e9;">
+  <div class="container">
+
+    <h2 class="text-center text-white fw-bold mb-5">~ ARTICLE ~</h2>
+
+    <div class="row g-4">
+
+      <!-- Artikel 1 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow border-0">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Rekayasa Perangkat Lunak</h5>
+            <p class="card-text text-muted">
+              Rekayasa Perangkat Lunak membahas proses perancangan, pengembangan,
+              pengujian, hingga pemeliharaan sistem perangkat lunak agar terstruktur,
+              efisien, dan sesuai kebutuhan pengguna.
+            </p>
+            <a href="https://id.wikipedia.org/wiki/Rekayasa_perangkat_lunak"
+               target="_blank"
+               class="btn btn-sm text-white"
+               style="background-color:#7b5fcf;">
+              Baca Selengkapnya
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Artikel 2 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow border-0">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Mengenal SDLC</h5>
+            <p class="card-text text-muted">
+              Software Development Life Cycle (SDLC) adalah tahapan sistematis
+              dalam membangun software mulai dari perencanaan, analisis,
+              desain, implementasi, hingga evaluasi.
+            </p>
+            <a href="https://en.wikipedia.org/wiki/Systems_development_life_cycle"
+            target="_blank"
+            class="btn btn-sm text-white"
+            style="background-color:#7b5fcf;">
+            Baca Selengkapnya
+          </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Artikel 3 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow border-0">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">UI/UX Design</h5>
+            <p class="card-text text-muted">
+              UI/UX berperan penting dalam menentukan kenyamanan pengguna.
+              Tampilan yang menarik serta navigasi yang mudah akan meningkatkan
+              kualitas dan keberhasilan sebuah aplikasi.
+            </p>
+            <a href="https://en.wikipedia.org/wiki/User_experience_design"
+            target="_blank"
+            class="btn btn-sm text-white"
+            style="background-color:#7b5fcf;">
+            Baca Selengkapnya
+          </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Artikel 4 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow border-0">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Database System</h5>
+            <p class="card-text text-muted">
+              Database merupakan komponen utama dalam sistem informasi
+              untuk menyimpan, mengelola, dan memproses data secara
+              terstruktur agar mudah diakses dan digunakan.
+            </p>
+            <a href="https://id.wikipedia.org/wiki/Basis_data"
+               target="_blank"
+               class="btn btn-sm text-white"
+               style="background-color:#7b5fcf;">
+              Baca Selengkapnya
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+<!-- Artikel akhir -->
+
+<!-- Guestbook awal -->
+<div id="guestbook" class="container-fluid py-5" style="background-color:#ffffff;">
+  <div class="row justify-content-center align-items-start">
+    <h2 class="text-center fw-bold mb-4" style="color: #7b5fcf;">~ GUESTBOOK ~</h2>
+
+    <div class="col-md-6 mb-4">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15958.82139594928!2d101.374!3d0.466!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31d5af1a9a0c1f4f%3A0x5e0bdbd25d1cfdb2!2sUIN%20Sultan%20Syarif%20Kasim%20Riau!5e0!3m2!1sen!2sid!4v1669555555555!5m2!1sen!2sid"
+        width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+
+    <div class="col-md-6">
+      <h5 class="fw-semibold mb-3 text-center" style="color: #7b5fcf;">Silahkan Isi Buku Tamu Ini</h5>
+      <form>
+        <div class="row mb-3">
+          <div class="col">
+            <input type="text" class="form-control" placeholder="First name">
+          </div>
+          <div class="col">
+            <input type="text" class="form-control" placeholder="Last name">
+          </div>
+          <div class="col">
+            <input type="text" class="form-control" placeholder="Username">
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-md-4">
+            <input type="text" class="form-control" placeholder="Age">
+          </div>
+          <div class="col-md-4">
+            <select class="form-select">
+              <option selected>City</option>
+              <option>Riau</option>
+              <option>Jakarta</option>
+              <option>Bandung</option>
+            </select>
+          </div>
+          <div class="col-md-4">
+            <input type="text" class="form-control" placeholder="Zip">
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <textarea class="form-control" rows="3" placeholder="Your Comment"></textarea>
+        </div>
+
+        <div class="form-check mb-3">
+          <input class="form-check-input" type="checkbox" id="agree">
+          <label class="form-check-label" for="agree">
+            Setuju dengan semua pernyataan
+          </label>
+        </div>
+
+        <button type="submit" class="btn text-white px-4" style="background-color:#7b5fcf;">Submit form</button>
+      </form>
+    </div>
+  </div>
+</div>
+<!-- Guestbook akhir -->
+
+<!-- Footer awal -->
+<div class="container-fluid text-center py-4 px-5" style="background-color:#cab2f8; color:#faf8ff; width:100%;">
+  <small>
+    Created by Diah Afsari<br>
+    Department of Information System Science and Technology Faculty<br>
+    Universitas Islam Negeri Sultan Syarif Kasim Riau<br>
+    Copyright © 2026
+  </small>
+</div>
+<!-- Footer akhir -->
+
+<script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

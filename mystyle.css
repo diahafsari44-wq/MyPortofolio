@@ -1,0 +1,42 @@
+
+  /* Top menu */
+.top-menu {
+    padding: 5px 15px;
+}
+
+.top-menu ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    font-size: 0.9em;
+}
+
+.top-menu ul li a {
+    color: white;
+    transition: 0.3s;
+}
+
+.top-menu ul li a:hover {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+
+  /* Header */
+.header img {
+    width: 100%;
+    display: block;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #6a1b9a;
+    padding: 10px 20px;
+}
+
+
+
+
